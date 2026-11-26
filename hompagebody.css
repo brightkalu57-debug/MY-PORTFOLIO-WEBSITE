@@ -1,6 +1,4 @@
 .Hero{
-    margin-top: 200px;
-    padding-inline: 65px;
     display: flex;
     column-gap: 100px;
 }
@@ -30,6 +28,9 @@
     border-radius: 5px;
     margin-left: 10px;
     border: solid 2px rgba(191, 191, 191, 0.774);
+}
+.download-cv-btn:hover{
+    background-color: rgba(255, 255, 255, 0.152);
 }
 .hero-achievments-container{
     display: grid;
@@ -84,6 +85,6 @@
     position: absolute;
     object-fit: contain;
     bottom: -5px;
-    filter: grayscale(200%) brightness(100%) contrast(2.8);
+    filter: grayscale(200%) brightness(100%) contrast(2.9);
     z-index: 20;
 }
