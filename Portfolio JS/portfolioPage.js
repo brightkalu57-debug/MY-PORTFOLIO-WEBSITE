@@ -11,6 +11,7 @@ const websiteProjects = [
   {
     name: "DEV-EVENTS Project",
     image: "images/devevent-project.png",
+    href: "https://devevent-project.vercel.app",
     categories: [
       "All",
       "API/AI Integrated Websites",
@@ -21,16 +22,19 @@ const websiteProjects = [
   {
     name: "CHATBOT Project",
     image: "images/react-chatbot-project.png",
+    href: "https://bright-chat-bot-project.vercel.app",
     categories: ["All", "React Websites"],
   },
   {
     name: "AMAZON-CLONE Project",
     image: "images/amazon-clone.png",
+    href: "https://bright-ecommerce-shop.vercel.app",
     categories: ["All", "E-commerce Websites"],
   },
   {
     name: "BRIEFY Project",
     image: "images/briefy-project.png",
+    href: "https://briefy-bright.vercel.app",
     categories: ["All", "API/AI Integrated Websites", "Next-js Websites"],
   },
 ];
@@ -55,11 +59,13 @@ function category() {
 
   let allProject = "";
   websiteProjects.forEach((proj) => {
-    allProject += `<div class="website-container">
+    allProject += `<a href=${proj.href}>
+        <div class="website-container">
           <div class="image-overlay"></div>
           <img src=${proj.image} />
           <div class="website-discription"><p>${proj.name}</p></div>
-        </div>`;
+        </div>
+        </a>`;
   });
   projectContainer.innerHTML = allProject;
 

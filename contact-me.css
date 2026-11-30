@@ -1,0 +1,54 @@
+.title-description {
+  font-size: 14px;
+}
+main {
+  display: flex;
+  justify-content: center;
+}
+form {
+  display: flex;
+  flex-direction: column;
+}
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  row-gap: 15px;
+  column-gap: 20px;
+  justify-content: center;
+  margin-top: 30px;
+}
+.form-input {
+  background-color: rgba(255, 255, 255, 0.09);
+  border: none;
+  width: 300px;
+  height: 30px;
+  color: rgba(191, 191, 191, 0.774);
+  padding-block: 10px;
+  padding-left: 20px;
+  padding-right: 0px;
+  border-radius: 10px;
+}
+.serviceOption {
+  background-color: black;
+}
+
+.sendbtn {
+  align-self: flex-end;
+  margin-top: 20px;
+  background-color: transparent;
+  color: white;
+  border: solid 2px;
+  padding: 5px 20px;
+  border-radius: 6px;
+}
+.sendbtn:hover {
+  background-color: rgba(255, 255, 255, 0.152);
+}
+@media (max-width: 440px) {
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-content: center;
+  }
+
+}

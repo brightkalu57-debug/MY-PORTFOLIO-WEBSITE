@@ -10,14 +10,30 @@
   </head>
   <body>
     <header class="header">
+      <div class="sidebar js-sidebar">
+        <div class="sidebar-logo-div">
+          <img class="logo" src="images/my logo 2.png" />
+          <p>RIGHT DEV</p>
+        </div>
+        <ul class="sidbarlinks">
+          <li><a class="current-link" ="index.html">Home</a></li>
+          <li><a href="services.html">Skills</a></li>
+          <li><a href="about-me.html">About me</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="contact-me.html">Contact me</a></li>
+        </ul>
+      </div>
       <div class="left-side-Header">
+        <img
+          class="harmburger-icon js-harmburger-icon"
+          src="/images/harmburger-icon.jpg"
+        />
         <img class="logo" src="images/my logo 2.png" />
         <p>RIGHT DEV</p>
       </div>
-      <ul class="middle-side-Header js-middle-side-Header">
-      </ul>
+      <ul class="middle-side-Header js-middle-side-Header"></ul>
       <div class="right-side-Header">
-        <button class="CTA-btn">Hire Me</button>
+        <button class="CTA-btn"><a href="contact-me.html">Hire Me</a></button>
       </div>
     </header>
     <main>
@@ -55,13 +71,62 @@
             you have an idea to bring to life, let's build something great
             together.
           </p>
-          <button>
+          <a
+            class="download-cv-btn"
+            href="bright-developer-cv.pdf"
+            download="bright-developer-cv.pdf"
+          >
             <img class="butttonimg" src="images/download-icon.png" /> Download
             CV
-          </button>
+          </a>
         </section>
       </div>
     </main>
+    <footer>
+      <div class="logodiv">
+        <img class="logo" src="/images/my logo 2.png" />
+        <p>RIGHT DEV</p>
+      </div>
+      <div class="footerlinks">
+        <p><a href="index.html">Home</a></p>
+        <p><a href="services.html">Skills</a></p>
+        <p><a href="about-me.html">About me</a></p>
+        <p><a href="portfolio.html">Portfolio</a></p>
+        <p><a href="contact-me.html">Contact me</a></p>
+      </div>
+      <div class="footerIcons-div">
+        <div class="footericon-container">
+          <img
+            class="footerIcons"
+            style="width: 40px; height: 40px"
+            src="/images/instagram-icon.png"
+          />
+        </div>
+        <div class="footericon-container">
+          <img class="footerIcons" src="/images/whatsapp-logo.jpg" />
+        </div>
+        <div class="footericon-container">
+          <img class="footerIcons" src="/images/telegram-logo.png" />
+        </div>
+        <div class="footericon-container">
+          <img class="footerIcons" src="/images/discord-logo.jpg" />
+        </div>
+      </div>
+      <div class="email-phone-div">
+        <div class="email-div">
+          <img class="footerIcons" src="/images/gmail-logo.png" />
+          <p class="footer-contactinfo">brightkalu57@gmail.com</p>
+        </div>
+        <div class="phone-div">
+          <img
+            class="footerIcons"
+            style="width: 50px"
+            src="/images/phone-icon.png"
+          />
+          <p class="footer-contactinfo">+234 813 821 6623</p>
+        </div>
+      </div>
+    </footer>
   </body>
   <script src="Portfolio JS/header.js"></script>
 </html>

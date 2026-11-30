@@ -1,90 +1,165 @@
-.Hero{
-    display: flex;
-    column-gap: 100px;
+.Hero {
+  display: flex;
+  column-gap: 100px;
+  margin-bottom: 250px;
 }
-.hero-p1{
-    font-family: 'Lucida Sans';
-    color: rgba(191, 191, 191, 0.774);
-    font-size: 18px;
+.hero-p1 {
+  font-family: "Lucida Sans";
+  color: rgba(191, 191, 191, 0.774);
+  font-size: 18px;
 }
-.hero-p1 span{
-    font-family: 'Lucida Sans';
-    color: rgba(233, 231, 231, 0.91);
-    font-size: 26px;
+.hero-p1 span {
+  font-family: "Lucida Sans";
+  color: rgba(233, 231, 231, 0.91);
+  font-size: 26px;
 }
 .hero-p2 {
-    font-family: 'Lucida Sans';
-    font-weight: 900;
-    color: rgba(233, 231, 231, 0.91);
-    font-size: 60px;
-    margin-top: 5px;
-    margin-bottom: 120px;
-    color: rgb(3, 192, 188);
+  font-family: "Lucida Sans";
+  font-weight: 900;
+  color: rgba(233, 231, 231, 0.91);
+  font-size: 60px;
+  margin-top: 5px;
+  margin-bottom: 40px;
+  color: rgb(3, 192, 188);
 }
-.download-cv-btn{
-    padding: 8px 22px;
-    background-color: transparent;
-    color: rgba(191, 191, 191, 0.774);
-    border-radius: 5px;
-    margin-left: 10px;
-    border: solid 2px rgba(191, 191, 191, 0.774);
+@media (min-width: 769px) and (max-width: 1032px) {
+  .hero-p2 {
+    width: 600px;
+  }
 }
-.download-cv-btn:hover{
-    background-color: rgba(255, 255, 255, 0.152);
+.cta-div {
+  margin-top: 40px;
 }
-.hero-achievments-container{
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    column-gap: 10px;
-    border-radius: 5px;
-    background-color: rgba(255, 255, 255, 0.09);
-    width: fit-content;
-    margin-top: 50px;
-    padding: 12px 15px;
+.download-cv-btn {
+  padding: 8px 22px;
+  background-color: transparent;
+  color: rgba(191, 191, 191, 0.774);
+  border-radius: 5px;
+  margin-left: 10px;
+  border: solid 2px rgba(191, 191, 191, 0.774);
 }
-.hero-achievments-container-col1{
-    border-right: solid gray;
-    padding: 0px 15px;
+.download-cv-btn:hover {
+  background-color: rgba(255, 255, 255, 0.152);
 }
-.hero-achievments-container-col-p1{
-    margin: 0px;
-    color: rgb(3, 192, 188);
-    font-family: 'Lucida Sans';
+.hero-achievments-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 10px;
+  border-radius: 5px;
+  background-color: rgba(255, 255, 255, 0.09);
+  width: fit-content;
+  margin-top: 50px;
+  padding: 12px 15px;
 }
-.hero-achievments-container-col-p2{
-    margin: 0px;
-    margin-top: 2px;
-    font-family: 'Lucida Sans';
+.hero-achievments-container-col1 {
+  border-right: solid gray;
+  padding: 0px 15px;
 }
-.hero-achievments-container-col2{
-    padding: 0px 15px;
+.hero-achievments-container-col-p1 {
+  margin: 0px;
+  color: rgb(3, 192, 188);
+  font-family: "Lucida Sans";
 }
-.image-section{
-    margin-top: 0px;
+.hero-achievments-container-col-p2 {
+  margin: 0px;
+  margin-top: 2px;
+  font-family: "Lucida Sans";
+}
+.hero-achievments-container-col2 {
+  padding: 0px 15px;
+}
+
+.image-section {
+  margin-top: 0px;
+  display: flex;
+  align-items: end;
+  height: 620px;
+  width: 550px;
+  overflow: hidden;
+  position: absolute;
+  right: 150px;
+  top: 0;
+  border-radius: 0 0 275px 275px;
+}
+.image-section-layer {
+  border-radius: 305px;
+  background-color: rgba(255, 255, 255, 0.034);
+  height: 550px;
+  width: 550px;
+  z-index: 0;
+  position: relative;
+}
+
+.image-section img {
+  height: 660px;
+  object-fit: contain;
+  position: absolute;
+  object-fit: contain;
+  bottom: 0px;
+  filter: grayscale(200%) brightness(100%) contrast(2.9);
+  z-index: 20;
+}
+
+@media (max-width: 1366px) {
+  .image-section img {
+    height: 600px;
+  }
+  .image-section {
+    height: 560px;
+    right: 20px;
+    width: 490px;
+  }
+  .image-section-layer {
+    height: 490px;
+    width: 490px;
+  }
+}
+@media (max-width: 768px) {
+  .image-section {
+    height: 460px;
+    width: 390px;
+    top: 550px;
+    left: 50%;
+    right: 50%;
+    transform: translateX(-50%);
+  }
+  .hero-achievments-container {
+    margin-inline: auto;
+  }
+  .image-section-layer {
+    height: 390px;
+    width: 390px;
+  }
+  .Hero {
+    margin-bottom: 590px;
     display: flex;
-    align-items: end;
-    height: 620px;
-    width: 550px;
-    overflow: hidden;
-    position: absolute;
-    right: 150px;
-    top: 0;
-    border-radius: 0 0 275px 275px;
+    justify-content: center;
+    border: solid;
+  }
+  .hero-p2,
+  .hero-p1 {
+    text-align: center;
+  }
+  .image-section img {
+    height: 500px;
+  }
+  .cta-div {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+  }
 }
-.image-section-layer{
-    border-radius: 305px;
-    background-color: rgba(255, 255, 255, 0.034);
-    height: 550px;
-    width: 550px;
-    z-index: 0;
-    position: relative;
-}
-.image-section img{
-    height: 660px;
-    object-fit: contain;
-    position: absolute;
-    object-fit: contain;
-    bottom: -5px;
-    filter: grayscale(200%) brightness(100%) contrast(2.9);
-    z-index: 20;
+@media (max-width: 440px) {
+  .image-section img {
+    height: 440px;
+  }
+  .image-section {
+    height: 400px;
+    right: 20px;
+    width: 340px;
+  }
+  .image-section-layer {
+    height: 340px;
+    width: 340px;
+  }
 }
