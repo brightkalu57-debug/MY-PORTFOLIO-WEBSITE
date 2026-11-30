@@ -84,12 +84,14 @@
     width: 150px;
     padding: 0;
   }
-  .header{
+  .left-side-Header P {
+    right: -8px;
+  }
+  .header {
     padding-right: 10px;
   }
   .harmburger-icon {
     display: flex;
-    margin-left: 10px;
+    left: 10px;
   }
-  
 }
