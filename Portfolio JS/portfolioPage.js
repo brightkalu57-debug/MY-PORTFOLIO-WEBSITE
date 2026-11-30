@@ -84,11 +84,13 @@ function category() {
 
           console.log(categoryState);
           if (matchingProjects) {
-            matchingProjectsHtml += `<div class="website-container">
-          <div class="image-overlay"></div>
-          <img src=${proj.image} />
-          <div class="website-discription"><p>${proj.name}</p></div>
-        </div>`;
+            matchingProjectsHtml += `<a href=${proj.href}>
+              <div class="website-container">
+                <div class="image-overlay"></div>
+                <img src=${proj.image} />
+                <div class="website-discription"><p>${proj.name}</p></div>
+              </div>
+            </a>`;
           }
         });
 
