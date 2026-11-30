@@ -41,10 +41,6 @@
   right: -12px;
 }
 
-.logo {
-  width: 200px;
-  padding: 0;
-}
 .middle-side-Header {
   display: flex;
   justify-content: space-between;
@@ -89,6 +85,11 @@
     padding: 0;
   }
   .header{
-    padding-right: 20px;
+    padding-right: 10px;
   }
+  .harmburger-icon {
+    display: flex;
+    margin-left: 10px;
+  }
+  
 }
