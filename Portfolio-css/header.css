@@ -52,13 +52,13 @@
 .middle-side-Header li {
   font-family: "Lucida Sans";
   padding: 0px;
-  margin: 0px;
+  margin: 10px;
 }
 .right-side-Header {
   display: flex;
   justify-content: end;
 }
-@media (max-width: 1032px) {
+@media (max-width: 1280px) {
   .middle-side-Header {
     display: none;
   }
