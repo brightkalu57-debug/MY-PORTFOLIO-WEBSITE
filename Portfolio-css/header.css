@@ -52,7 +52,7 @@
 .middle-side-Header li {
   font-family: "Lucida Sans";
   padding: 0px;
-  margin: 10px;
+  margin: 0px;
 }
 .right-side-Header {
   display: flex;
